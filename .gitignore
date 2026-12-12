@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+pttm-engine
+*.csv
+!schema.csv
+*.tsv
+*.xlsx
+*.png
+*.pdf
+*.pptx
+*.zip
+*.json
+data/
+results/
+private/
